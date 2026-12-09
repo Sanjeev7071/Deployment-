@@ -1,0 +1,20 @@
+
+{
+  "name": "utility-library-testing",
+  "version": "1.0.0",
+  "description": "Unit tests for a JavaScript utility library",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  },
+  "jest": {
+    "coverageReporters": ["text", "lcov"],
+    "collectCoverageFrom": ["src/**/*.js"]
+  }
+}
