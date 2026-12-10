@@ -6,7 +6,7 @@
  * @returns {boolean} True if value exists.
  */
 export function contains(arr, value) {
-  return arr.indexOf(value) > 0;
+  return arr.indexOf(value) !== -1;
 }
 
 /**
