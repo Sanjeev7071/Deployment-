@@ -1,6 +1,6 @@
 # Utility Library Testing
 
-[![Coverage Status](https://coveralls.io/repos/github/Sanjeev7071/Deployment-/badge.svg?branch=master)](https://coveralls.io/github/Sanjeev7071/Deployment-?branch=master)
+[![Coverage Status](https://coveralls.io/repos/github/Sanjeev7071/Deployment-/badge.svg?branch=master&kill_cache=1)](https://coveralls.io/github/Sanjeev7071/Deployment-?branch=master)
 
 ## Project Overview
 
